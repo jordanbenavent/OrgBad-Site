@@ -91,7 +91,7 @@
   </g></svg>
       <div>
         <p class="brand">Org<span>Bad</span></p>
-        <p class="updated">Organisation des créneaux de badminton d’un club · mis à jour le 19 novembre 2026</p>
+        <p class="updated">Organisation des créneaux de badminton d’un club · mis à jour le 26 novembre 2026</p>
       </div>
     </div>
     <nav>
@@ -105,31 +105,38 @@
 
   <section id="confidentialite">
     <h2>Politique de confidentialité</h2>
-    <p>OrgBad sert à organiser les créneaux d’un club de badminton : saisons, groupes, créneaux, inscriptions et liste d’attente. Cette page explique quelles données l’application utilise, pourquoi, et comment les effacer.</p>
+    <p>OrgBad sert à organiser les créneaux d’un club de badminton : saisons, groupes, créneaux, inscriptions et liste d’attente, ainsi que les annonces et les discussions du club. Cette page explique quelles données l’application utilise, pourquoi, et comment les effacer.</p>
     <div class="callout">En bref : seulement ce qu’il faut pour organiser les créneaux de ton club. Pas de publicité, pas de statistiques d’usage, pas de revente de données, pas de géolocalisation du téléphone.</div>
 
     <h3>Les données que nous conservons</h3>
     <ul>
-      <li><strong>Ton compte</strong> : adresse email, mot de passe (stocké chiffré, jamais lisible) et nom affiché.</li>
+      <li><strong>Ton compte</strong> : adresse email, mot de passe (stocké chiffré, jamais lisible), prénom, nom, date de naissance et, si tu en ajoutes une, ta photo de profil.</li>
+      <li><strong>Tes enfants</strong>, si tu es tuteur d’un enfant de moins de 15 ans : son prénom, son nom, sa date de naissance, sa photo si tu en ajoutes une, ses clubs, ses groupes et ses réponses aux créneaux.</li>
       <li><strong>Ta vie de club</strong> : les clubs et saisons que tu as rejoints, tes groupes, tes rôles de responsable ou d’administrateur, tes demandes d’adhésion.</li>
       <li><strong>Tes réponses</strong> aux créneaux : inscrit, absent ou en liste d’attente.</li>
-      <li><strong>Ce que tu crées</strong> si tu es responsable : créneaux et séries (titre, horaires, lieu, nombre de places), groupes.</li>
+      <li><strong>Ce que tu écris</strong> : les annonces et leurs réponses, les commentaires des créneaux et les messages de tes discussions privées.</li>
+      <li><strong>Ce que tu crées</strong> si tu es responsable : créneaux et séries (titre, description, horaires, lieu, nombre de places), groupes, et le logo du club si tu en es le propriétaire.</li>
+      <li><strong>Signalements et blocages</strong> : les personnes que tu bloques, et les signalements que tu envoies (motif, détails, copie du contenu signalé et des messages ou commentaires qui le précèdent).</li>
       <li><strong>Les notifications</strong> : l’identifiant de notification de ton téléphone, les notifications envoyées et tes réglages de notifications.</li>
     </ul>
 
     <h3>Pourquoi</h3>
-    <p>Uniquement pour faire fonctionner l’application : te connecter, afficher les créneaux de tes groupes, gérer les inscriptions et la liste d’attente, et te prévenir (place libérée, créneau annulé, nouveau créneau, demande d’adhésion). La base légale est l’exécution du service que tu demandes en créant un compte.</p>
+    <p>Uniquement pour faire fonctionner l’application : te connecter, afficher les créneaux de tes groupes, gérer les inscriptions et la liste d’attente, échanger avec ton club (annonces, commentaires, discussions) et te prévenir (place libérée, créneau annulé, nouveau créneau, nouveau message, demande d’adhésion). La date de naissance sert à vérifier l’âge minimum et à appliquer les règles des mineurs. Les signalements servent à modérer les contenus. La base légale est l’exécution du service que tu demandes en créant un compte.</p>
 
     <h3>Qui voit quoi</h3>
     <ul>
-      <li>Ton <strong>nom affiché</strong> est visible des autres utilisateurs de l’application, notamment dans les listes d’inscrits et de membres de ton club.</li>
+      <li>Ton <strong>prénom, ton nom et ta photo</strong> sont visibles des autres utilisateurs de l’application, notamment dans les listes d’inscrits, de membres et dans les messages. La photo est enregistrée à une adresse impossible à deviner : seule une personne qui a ce lien peut l’afficher.</li>
+      <li>Ta <strong>date de naissance</strong> n’est visible que de toi, de ton tuteur si tu es un enfant, et des responsables de tes clubs, qui voient ton âge pour traiter les adhésions. Les autres membres ne la voient pas.</li>
       <li>Tes <strong>réponses à un créneau</strong> sont visibles des joueurs qui peuvent y participer et des responsables du club.</li>
+      <li>Les <strong>annonces et commentaires</strong> sont visibles des membres des groupes concernés et des responsables du club.</li>
+      <li>Les <strong>messages privés</strong> ne sont visibles que des participants de la discussion. Si l’un d’eux signale un message, une copie de ce message et des messages qui le précèdent est transmise aux responsables du club et à l’équipe OrgBad pour qu’ils l’examinent.</li>
+      <li>Un <strong>signalement</strong> reste anonyme : ni la personne signalée ni les responsables ne savent qui l’a envoyé.</li>
       <li>Ton <strong>adresse email</strong> n’est montrée à personne dans l’application.</li>
     </ul>
 
     <h3>Services utilisés</h3>
     <ul>
-      <li><strong>Supabase</strong> : hébergement de la base de données et des comptes.</li>
+      <li><strong>Supabase</strong> : hébergement de la base de données, des comptes et des photos.</li>
       <li><strong>Expo</strong> et <strong>Google Firebase Cloud Messaging</strong> : acheminement des notifications vers ton téléphone (identifiant de notification, titre et texte de la notification).</li>
       <li><strong>IGN – Géoplateforme</strong> : quand un responsable tape le lieu d’un créneau, le texte saisi est envoyé pour proposer des adresses et afficher une petite carte. Aucune donnée sur toi n’est transmise.</li>
       <li><strong>Ministère de l’Éducation nationale (data.education.gouv.fr)</strong> : récupération du calendrier des vacances scolaires pour les séries de créneaux. Seule la zone scolaire du club est transmise.</li>
@@ -137,13 +144,20 @@
     <p>Aucune de ces données n’est vendue ni utilisée à des fins publicitaires.</p>
 
     <h3>Durée de conservation</h3>
-    <p>Tes données sont conservées tant que ton compte existe. Quand tu supprimes ton compte, elles sont effacées immédiatement. Les créneaux que tu as créés restent visibles pour ton club, sans mention de leur auteur.</p>
+    <p>Tes données sont conservées tant que ton compte existe. Tes annonces, commentaires et messages restent jusqu’à ce que tu les supprimes ou que tu supprimes ton compte. Quand tu supprimes ton compte, tes données sont effacées immédiatement, avec celles de tes enfants. Les créneaux que tu as créés restent visibles pour ton club, sans mention de leur auteur. Les signalements que tu as envoyés sont conservés pour la modération, sans ton nom.</p>
 
     <h3>Tes droits</h3>
-    <p>Tu peux à tout moment accéder à tes données, les corriger (ton nom se modifie dans l’application), les effacer, ou t’opposer à leur traitement en supprimant ton compte. Pour toute demande, écris à l’adresse de <a href="#contact">contact</a>. Si tu estimes que tes droits ne sont pas respectés, tu peux saisir la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+    <p>Tu peux à tout moment accéder à tes données, les corriger (ton nom et ta photo se modifient dans l’application ; pour ta date de naissance, écris-nous), les effacer, ou t’opposer à leur traitement en supprimant ton compte. Pour toute demande, écris à l’adresse de <a href="#contact">contact</a>. Si tu estimes que tes droits ne sont pas respectés, tu peux saisir la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
 
     <h3>Mineurs</h3>
-    <p>Pour un joueur de moins de 15 ans, le compte doit être créé avec l’accord d’un parent.</p>
+    <ul>
+      <li><strong>Il faut avoir 15 ans</strong> pour créer un compte.</li>
+      <li><strong>Moins de 15 ans</strong> : l’enfant n’a pas de compte. Un parent ou tuteur majeur crée son propre compte et l’ajoute depuis <strong>Profil &gt; Devenir tuteur d’un enfant</strong> : il consent ainsi au traitement des données de l’enfant. Il demande ses adhésions, répond aux créneaux pour lui et reçoit ses notifications. L’enfant n’a pas de messages privés. Le tuteur peut retirer le profil de l’enfant à tout moment, ce qui efface ses données.</li>
+      <li><strong>De 15 à 17 ans</strong> : le jeune a son propre compte. Chaque club choisit ses messages privés : avec tous les membres, avec les autres mineurs et les responsables, seulement avec les responsables, ou aucun. S’il est dans plusieurs clubs, le réglage le plus strict s’applique.</li>
+    </ul>
+
+    <h3>Signaler et bloquer</h3>
+    <p>Une annonce, une réponse, un commentaire, un message ou une personne (par exemple pour sa photo) se signale depuis l’application, par un appui long ou depuis la page de la personne. Les responsables du club et l’équipe OrgBad examinent chaque signalement et peuvent supprimer le contenu, retirer une photo ou retirer la personne du club. Bloquer quelqu’un masque ses annonces, commentaires et messages, et empêche de vous écrire en privé ; il n’en est pas prévenu.</p>
   </section>
 
   <section id="suppression">
@@ -158,12 +172,14 @@
     <p>Écris à <a href="mailto:orgbad.app@gmail.com?subject=Suppression%20de%20mon%20compte%20OrgBad">orgbad.app@gmail.com</a> depuis l’adresse email de ton compte, avec pour objet « Suppression de mon compte ». Il est supprimé sous 30 jours au plus, et tu reçois une confirmation.</p>
     <h3>Ce qui est effacé</h3>
     <ul>
-      <li>Ton compte : email, mot de passe et nom affiché.</li>
+      <li>Ton compte : email, mot de passe, prénom, nom, date de naissance et photo.</li>
+      <li>Les profils des enfants dont tu es tuteur, avec toutes leurs données.</li>
       <li>Tes inscriptions aux clubs, saisons et groupes, et tes rôles de responsable.</li>
       <li>Tes réponses aux créneaux (passées et à venir) : tes places à venir sont libérées pour la liste d’attente.</li>
-      <li>Tes demandes d’adhésion, tes notifications, tes réglages et l’identifiant de notification de tes téléphones.</li>
+      <li>Tes annonces et leurs réponses, tes commentaires et tes messages.</li>
+      <li>Tes demandes d’adhésion, tes notifications, tes réglages, tes blocages, les signalements qui te concernent et l’identifiant de notification de tes téléphones.</li>
     </ul>
-    <p>Les créneaux et séries que tu as créés restent en place pour ton club, sans mention de leur auteur. Rien d’autre n’est conservé.</p>
+    <p>Les créneaux et séries que tu as créés restent en place pour ton club, sans mention de leur auteur. Les signalements que tu as envoyés restent, sans ton nom. Rien d’autre n’est conservé.</p>
   </section>
 
   <section id="contact">
